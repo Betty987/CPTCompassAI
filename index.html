@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CPT Compass AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <aside class="panel input-panel" aria-label="Candidate and job inputs">
+          <div class="brand-row">
+            <div class="mark">CC</div>
+            <div>
+              <p class="eyebrow">Agentic Internship Copilot</p>
+              <h1>CPT Compass AI</h1>
+            </div>
+          </div>
+
+          <label>
+            Candidate profile
+            <textarea id="profile" rows="9"></textarea>
+          </label>
+
+          <label>
+            Target role
+            <select id="targetRole">
+              <option>Machine Learning Engineer Intern</option>
+              <option>Software Engineering Intern</option>
+              <option>Data Scientist Intern</option>
+              <option>Data Analyst Intern</option>
+              <option>AI Engineer Intern</option>
+            </select>
+          </label>
+
+          <label>
+            Job description
+            <textarea id="jobDescription" rows="8"></textarea>
+          </label>
+
+          <label>
+            Project inventory
+            <textarea id="projects" rows="6"></textarea>
+          </label>
+
+          <label>
+            Constraints
+            <input id="constraints" type="text" />
+          </label>
+
+          <div class="actions">
+            <button id="runAi" type="button">Run Gemini Scoring</button>
+            <button id="runDemo" type="button" class="secondary">Show Sample</button>
+          </div>
+        </aside>
+
+        <section class="output-area" aria-live="polite">
+          <header class="hero">
+            <div>
+              <p class="eyebrow">SWE + ML + Analytics positioning</p>
+              <h2>Use AI agents to score a job fit and produce resume, CPT, and interview strategy.</h2>
+            </div>
+            <div class="score-ring">
+              <span id="overallScore">--</span>
+              <small>fit score</small>
+            </div>
+          </header>
+
+          <section class="role-grid" id="roleFit"></section>
+
+          <article class="panel scoring-panel">
+            <div class="section-title">
+              <span></span>
+              <h3>Scoring Basis</h3>
+            </div>
+            <ul id="scoringBasis"></ul>
+          </article>
+
+          <section class="agent-grid" id="agentFindings"></section>
+
+          <section class="two-column">
+            <article class="panel">
+              <div class="section-title">
+                <span></span>
+                <h3>Resume Bullets</h3>
+              </div>
+              <ul id="resumeBullets"></ul>
+            </article>
+
+            <article class="panel">
+              <div class="section-title">
+                <span></span>
+                <h3>Proud Project Story</h3>
+              </div>
+              <div id="projectStory"></div>
+            </article>
+          </section>
+
+          <section class="two-column">
+            <article class="panel">
+              <div class="section-title">
+                <span></span>
+                <h3>Technical Prep</h3>
+              </div>
+              <div id="prepPlan"></div>
+            </article>
+
+            <article class="panel">
+              <div class="section-title">
+                <span></span>
+                <h3>Application Notes</h3>
+              </div>
+              <ul id="applicationNotes"></ul>
+            </article>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

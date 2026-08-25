@@ -1,0 +1,19 @@
+{
+  "name": "cpt-compass-ai",
+  "version": "1.0.0",
+  "description": "Agentic AI internship copilot for F-1 CPT applicants targeting SWE, ML, and data roles.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env server.mjs",
+    "start": "node --env-file=.env server.mjs"
+  },
+  "keywords": [
+    "agentic-ai",
+    "internship",
+    "data-science",
+    "gemini",
+    "cpt"
+  ],
+  "author": "",
+  "license": "MIT"
+}
