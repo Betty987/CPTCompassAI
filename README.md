@@ -2,8 +2,6 @@
 
 CPT Compass AI is an agentic AI internship-readiness app for students applying to software engineering, machine learning, data science, and analytics internships. It analyzes a candidate profile against a target job description and returns role-fit scores, resume strategy, CPT/OPT screening notes, interview talking points, and a focused technical prep plan.
 
-I built this project to make internship applications less generic: instead of asking a chatbot for broad advice, the app decomposes the workflow into specialized agents with a shared scoring rubric.
-
 ## Features
 
 - Multi-agent analysis for resume positioning, role matching, CPT/OPT screening, and interview prep
